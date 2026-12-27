@@ -4,6 +4,9 @@ Writes the shopfront picture (600 by 800 portrait) to /output/entry.png.
 The picture was painted with an image model, then the shop name and the
 door number were drawn crisply onto the sign board and the round plaque
 so both read clearly at any size.
+
+The dome holds a winking cloud, one lightning ribbon and a rainbow;
+the shop windows below are stacked with jars of bottled weather.
 """
 
 import os
